@@ -30,7 +30,7 @@ fn plugin_claims() {
     for (table, root) in [
         ("CLAIMS", "prop_get"),
         ("CALL_CLAIMS", "call"),
-        ("NEWINDEX_CLAIMS", "newindex"),
+        ("NEWINDEX_S", "newindex"),
     ] {
         let (set, prs) = claim_set(PLUGIN_CLAIMER.1, root);
         code += &format!("/// src/plugin_host/api*.rs: the plugin domain's {table} (build.rs).\npub static {table}: &[&str] = &[\n");
